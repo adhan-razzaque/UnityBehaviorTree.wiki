@@ -20,6 +20,6 @@ The majority of the Behavior Tree workflow will be structuring the tree to achie
 
 TODO
 
-## FAQ
+## HOW-TO
 
-TODO
+- [How-To: Make a New Action](https://github.com/adhan-razzaque/UnityBehaviorTree/wiki/How%E2%80%90To:-Make-a-New-Action)
