@@ -23,3 +23,4 @@ TODO
 ## HOW-TO
 
 - [How-To: Make a New Action](https://github.com/adhan-razzaque/UnityBehaviorTree/wiki/How%E2%80%90To:-Make-a-New-Action)
+- [How-To: Make a New Behavior Tree](https://github.com/adhan-razzaque/UnityBehaviorTree/wiki/How%E2%80%90To:-Make-a-New-Behavior-Tree)
